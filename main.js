@@ -68,7 +68,7 @@ const taglines = [
   "I turn complexity into learning."
 ];
 
-let taglineIndex = 0;
+let taglineIndex = 1; // taglines[0] is already shown statically on load
 const taglineInterval = 3000; // 3 seconds per tagline
 
 function rotateTagline() {
