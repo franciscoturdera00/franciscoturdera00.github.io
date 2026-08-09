@@ -1,0 +1,33 @@
+# PM coordination machinery — ephemeral, do not commit
+.lilo-inbox/
+.lilo-outbox/
+.team-state.json
+
+# This repo is also the literal deployed artifact (GitHub Pages serves it from
+# root/main), and it's going PUBLIC. None of the Lilo/Claude Code orchestration
+# scaffolding belongs in a public personal-branding repo, durability-for-resume
+# concerns aside. .team-history.jsonl included: useful locally, not meant to ship.
+.claude/
+.mcp.json
+agents/
+.team-profile
+.team-history.jsonl
+
+# Secrets / local env
+.env
+.env.local
+.env.*.local
+# Keep .env.example tracked.
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editor cruft
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Append stack-specific entries below this line (Python __pycache__, Node node_modules, build artifacts, etc.)
