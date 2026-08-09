@@ -69,7 +69,7 @@ const taglines = [
 ];
 
 let taglineIndex = 0;
-const taglineInterval = 4000; // 4 seconds per tagline
+const taglineInterval = 3000; // 3 seconds per tagline
 
 function rotateTagline() {
   cyclingTagline.textContent = taglines[taglineIndex];
